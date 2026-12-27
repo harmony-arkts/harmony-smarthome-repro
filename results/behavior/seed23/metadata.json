@@ -1,0 +1,100 @@
+{
+  "houses": {
+    "aruba": {
+      "raw_events": 1719553,
+      "segments": 12796,
+      "segment_labels": {
+        "Sleeping": 401,
+        "Other": 6354,
+        "Bed_to_Toilet": 157,
+        "Meal_Preparation": 1606,
+        "Relax": 2918,
+        "Housekeeping": 33,
+        "Eating": 254,
+        "Wash_Dishes": 63,
+        "Leave_Home": 411,
+        "Enter_Home": 422,
+        "Work": 171,
+        "Respirate": 6
+      },
+      "samples": 12785,
+      "sha256": "abfd43b32361d062515320b5c28e87b0c9be5a0d4e777a8f85054abc7d9e61dc"
+    },
+    "milan": {
+      "raw_events": 433665,
+      "segments": 4360,
+      "segment_labels": {
+        "Other": 1993,
+        "Bed_to_Toilet": 88,
+        "Sleep": 156,
+        "Morning_Meds": 41,
+        "Watch_TV": 114,
+        "Kitchen_Activity": 554,
+        "Chores": 23,
+        "Leave_Home": 214,
+        "Read": 314,
+        "Guest_Bathroom": 330,
+        "Master_Bathroom": 305,
+        "Desk_Activity": 54,
+        "Eve_Meds": 19,
+        "Meditate": 17,
+        "Dining_Rm_Activity": 21,
+        "Master_Bedroom_Activity": 117
+      },
+      "samples": 4349,
+      "sha256": "b87bdba4c81c4f8e00773c757ee46bba4bedddb12ffb248816130f840dad9b45"
+    }
+  },
+  "window": 10,
+  "classes": [
+    "烹饪",
+    "用餐",
+    "休闲",
+    "工作",
+    "睡眠",
+    "洗漱",
+    "出入",
+    "家务",
+    "服药",
+    "其他"
+  ],
+  "splits": {
+    "aruba": {
+      "train": 8182,
+      "cal": 2046,
+      "test": 2557
+    },
+    "milan": {
+      "train": 2783,
+      "cal": 696,
+      "test": 870
+    },
+    "train": 10965,
+    "cal": 2742,
+    "test": 3427
+  },
+  "test_class_counts": {
+    "0": 440,
+    "9": 1690,
+    "2": 636,
+    "4": 150,
+    "5": 176,
+    "3": 53,
+    "6": 219,
+    "7": 3,
+    "1": 41,
+    "8": 19
+  },
+  "train_class_counts": {
+    "2": 2180,
+    "9": 5395,
+    "7": 114,
+    "0": 1319,
+    "1": 195,
+    "6": 702,
+    "3": 138,
+    "4": 407,
+    "5": 483,
+    "8": 32
+  }
+}

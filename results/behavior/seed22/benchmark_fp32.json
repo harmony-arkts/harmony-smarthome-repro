@@ -1,0 +1,13 @@
+{
+  "format": "fp32",
+  "parameter_count": 21722,
+  "file_bytes": 90271,
+  "cpu_median_ms": 0.0875,
+  "cpu_p95_ms": 0.096125,
+  "peak_rss_mib": 225.671875,
+  "samples": 3427,
+  "warmup": 40,
+  "python": "3.12.9",
+  "torch": "2.16.0",
+  "platform": "macOS-26.5.1-arm64-arm-64bit"
+}

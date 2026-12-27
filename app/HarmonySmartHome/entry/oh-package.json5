@@ -1,0 +1,11 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "基于鸿蒙分布式软总线的智能家居低时延协同控制系统",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {},
+  "devDependencies": {},
+  "dynamicDependencies": {}
+}

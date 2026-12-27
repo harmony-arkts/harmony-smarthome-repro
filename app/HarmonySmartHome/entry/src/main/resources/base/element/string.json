@@ -1,0 +1,28 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "低时延协同控制模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "智能家居低时延协同控制系统"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "智家低时延协同控制"
+    },
+    {
+      "name": "distributed_reason",
+      "value": "用于分布式软总线设备发现与跨设备协同控制"
+    },
+    {
+      "name": "wifi_reason",
+      "value": "用于评估家庭网络中各链路的通信质量"
+    },
+    {
+      "name": "bluetooth_reason",
+      "value": "用于在断网场景下通过蓝牙备用通道维持基本控制"
+    }
+  ]
+}

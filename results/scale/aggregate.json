@@ -1,0 +1,1515 @@
+{
+  "参与规模 K=100（无保护）": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.9429895458586351,
+    "accuracy_std": 0.04150264598339623,
+    "macro_f1_mean": 0.6683071073086433,
+    "macro_f1_std": 0.04360464607635705,
+    "sample_attack_mean": 0.51,
+    "family_attack_mean": null,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 0.0,
+    "seconds": [
+      24.149168968200684,
+      26.907552003860474,
+      25.5068461894989
+    ],
+    "config": {
+      "name": "参与规模 K=100（无保护）",
+      "mode": "fed",
+      "families": 100,
+      "online": 100,
+      "epsilon": -1,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.4928411820843577,
+        "macro_f1": 0.3134150433459065
+      },
+      {
+        "round": 10,
+        "accuracy": 0.7977100679255814,
+        "macro_f1": 0.5476314855937877
+      },
+      {
+        "round": 15,
+        "accuracy": 0.8914443646296574,
+        "macro_f1": 0.623302400975928
+      },
+      {
+        "round": 20,
+        "accuracy": 0.9354850174316232,
+        "macro_f1": 0.6625849630041923
+      },
+      {
+        "round": 25,
+        "accuracy": 0.946522732012292,
+        "macro_f1": 0.6702633725276925
+      },
+      {
+        "round": 30,
+        "accuracy": 0.9429895458586351,
+        "macro_f1": 0.6683071073086433
+      }
+    ]
+  },
+  "参与规模 K=400（ε=2）": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.3243169594702739,
+    "accuracy_std": 0.06683485329852396,
+    "macro_f1_mean": 0.18298354444059872,
+    "macro_f1_std": 0.05610509994166765,
+    "sample_attack_mean": 0.5166666666666667,
+    "family_attack_mean": null,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 2.6148500249924655,
+    "seconds": [
+      27.500401973724365,
+      28.007984161376953,
+      26.815937042236328
+    ],
+    "config": {
+      "name": "参与规模 K=400（ε=2）",
+      "mode": "fed",
+      "families": 400,
+      "online": 100,
+      "epsilon": 2,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": true
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.17299194613606309,
+        "macro_f1": 0.09227224944803154
+      },
+      {
+        "round": 10,
+        "accuracy": 0.26516897399880107,
+        "macro_f1": 0.12457290498244007
+      },
+      {
+        "round": 15,
+        "accuracy": 0.263943797677769,
+        "macro_f1": 0.15548757416240397
+      },
+      {
+        "round": 20,
+        "accuracy": 0.3302990275824644,
+        "macro_f1": 0.17151111110285056
+      },
+      {
+        "round": 25,
+        "accuracy": 0.352684900730926,
+        "macro_f1": 0.1809387715928632
+      },
+      {
+        "round": 30,
+        "accuracy": 0.31988658251912555,
+        "macro_f1": 0.1777568170957827
+      }
+    ]
+  },
+  "联邦平均＋差分隐私 ε=2": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.8212394071756401,
+    "accuracy_std": 0.07771629143258955,
+    "macro_f1_mean": 0.5719587818492101,
+    "macro_f1_std": 0.06975666898442398,
+    "sample_attack_mean": 0.5473333333333333,
+    "family_attack_mean": 0.5436459679224924,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 1.4165977781439576,
+    "seconds": [
+      31.537508010864258,
+      29.988859176635742,
+      30.06104016304016
+    ],
+    "config": {
+      "name": "联邦平均＋差分隐私 ε=2",
+      "mode": "fed",
+      "families": 1000,
+      "online": 100,
+      "epsilon": 2,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.38521692778956956,
+        "macro_f1": 0.21345541692231387
+      },
+      {
+        "round": 10,
+        "accuracy": 0.5176082609034015,
+        "macro_f1": 0.30571228104186815
+      },
+      {
+        "round": 15,
+        "accuracy": 0.6591608881496273,
+        "macro_f1": 0.44480813660464674
+      },
+      {
+        "round": 20,
+        "accuracy": 0.7152609406988105,
+        "macro_f1": 0.48349914708023833
+      },
+      {
+        "round": 25,
+        "accuracy": 0.7929144596640555,
+        "macro_f1": 0.5460247791165442
+      },
+      {
+        "round": 30,
+        "accuracy": 0.8155244051810921,
+        "macro_f1": 0.558536240970509
+      }
+    ]
+  },
+  "在线率 q=0.1": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.9450996684666513,
+    "accuracy_std": 0.017135229356925658,
+    "macro_f1_mean": 0.6790375844346229,
+    "macro_f1_std": 0.02042326329857538,
+    "sample_attack_mean": 0.5216666666666666,
+    "family_attack_mean": 0.5527415109312948,
+    "uplink_mib_mean": 3.8177490234375,
+    "sigma_mean": 0.0,
+    "seconds": [
+      11.05551815032959,
+      11.202365159988403,
+      11.37666130065918
+    ],
+    "config": {
+      "name": "在线率 q=0.1",
+      "mode": "fed",
+      "families": 400,
+      "online": 40,
+      "epsilon": -1,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.44335470534305865,
+        "macro_f1": 0.27384151949642693
+      },
+      {
+        "round": 10,
+        "accuracy": 0.8077729821098069,
+        "macro_f1": 0.5612593127854023
+      },
+      {
+        "round": 15,
+        "accuracy": 0.9108194155351442,
+        "macro_f1": 0.6462602828350605
+      },
+      {
+        "round": 20,
+        "accuracy": 0.9274152371988942,
+        "macro_f1": 0.6555037680855021
+      },
+      {
+        "round": 25,
+        "accuracy": 0.9577313635484628,
+        "macro_f1": 0.6811685896808682
+      },
+      {
+        "round": 30,
+        "accuracy": 0.9463741525512034,
+        "macro_f1": 0.672214844197829
+      }
+    ]
+  },
+  "各家庭独立训练（K=400）": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.4882153856759725,
+    "accuracy_std": 0.004314454205216913,
+    "macro_f1_mean": 0.16401355498154793,
+    "macro_f1_std": 0.0032050825952010505,
+    "sample_attack_mean": 0.5275,
+    "family_attack_mean": null,
+    "uplink_mib_mean": 0.0,
+    "sigma_mean": 0.0,
+    "seconds": [
+      80.30872797966003,
+      65.26855969429016,
+      61.55811381340027
+    ],
+    "config": {
+      "name": "各家庭独立训练（K=400）",
+      "mode": "independent",
+      "families": 400,
+      "online": 100,
+      "epsilon": -1,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": []
+  },
+  "参与规模 K=400（无保护）": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.9463168562778358,
+    "accuracy_std": 0.028429603552924725,
+    "macro_f1_mean": 0.6807505960676558,
+    "macro_f1_std": 0.03217917927120024,
+    "sample_attack_mean": 0.5125000000000001,
+    "family_attack_mean": null,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 0.0,
+    "seconds": [
+      25.26201605796814,
+      27.324272871017456,
+      25.965742826461792
+    ],
+    "config": {
+      "name": "参与规模 K=400（无保护）",
+      "mode": "fed",
+      "families": 400,
+      "online": 100,
+      "epsilon": -1,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.4451599046042049,
+        "macro_f1": 0.28308398119139383
+      },
+      {
+        "round": 10,
+        "accuracy": 0.8109318767109223,
+        "macro_f1": 0.5638116724403736
+      },
+      {
+        "round": 15,
+        "accuracy": 0.9031672971041033,
+        "macro_f1": 0.6380143600195204
+      },
+      {
+        "round": 20,
+        "accuracy": 0.9251308603493148,
+        "macro_f1": 0.6556618137112477
+      },
+      {
+        "round": 25,
+        "accuracy": 0.9606080983268708,
+        "macro_f1": 0.6845912613958545
+      },
+      {
+        "round": 30,
+        "accuracy": 0.9448479627997909,
+        "macro_f1": 0.6705489375857555
+      }
+    ]
+  },
+  "参与规模 K=100（ε=2）": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.1301205148862753,
+    "accuracy_std": 0.04638642930724662,
+    "macro_f1_mean": 0.05523917669447397,
+    "macro_f1_std": 0.029939480743283665,
+    "sample_attack_mean": 0.54,
+    "family_attack_mean": null,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 9.116775748808381,
+    "seconds": [
+      25.705684900283813,
+      25.160990953445435,
+      25.621353149414062
+    ],
+    "config": {
+      "name": "参与规模 K=100（ε=2）",
+      "mode": "fed",
+      "families": 100,
+      "online": 100,
+      "epsilon": 2,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": true
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.09351458220927589,
+        "macro_f1": 0.029267919150463936
+      },
+      {
+        "round": 10,
+        "accuracy": 0.0795670870900655,
+        "macro_f1": 0.03050648706278926
+      },
+      {
+        "round": 15,
+        "accuracy": 0.10869705026636844,
+        "macro_f1": 0.047654611638181216
+      },
+      {
+        "round": 20,
+        "accuracy": 0.11076895149237259,
+        "macro_f1": 0.051981860081661675
+      },
+      {
+        "round": 25,
+        "accuracy": 0.10991569274237539,
+        "macro_f1": 0.039480572254286396
+      },
+      {
+        "round": 30,
+        "accuracy": 0.1301205148862753,
+        "macro_f1": 0.05523917669447397
+      }
+    ]
+  },
+  "参与规模 K=200（ε=2）": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.11593380058851967,
+    "accuracy_std": 0.08421277970523329,
+    "macro_f1_mean": 0.046777583630509156,
+    "macro_f1_std": 0.0406043445018022,
+    "sample_attack_mean": 0.5333333333333333,
+    "family_attack_mean": null,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 4.757736219856268,
+    "seconds": [
+      24.9264497756958,
+      25.463021993637085,
+      26.75621509552002
+    ],
+    "config": {
+      "name": "参与规模 K=200（ε=2）",
+      "mode": "fed",
+      "families": 200,
+      "online": 100,
+      "epsilon": 2,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": true
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.12112458800719607,
+        "macro_f1": 0.04693907114103286
+      },
+      {
+        "round": 10,
+        "accuracy": 0.09471328796483779,
+        "macro_f1": 0.035657566670285266
+      },
+      {
+        "round": 15,
+        "accuracy": 0.16868884487837718,
+        "macro_f1": 0.07149509813630296
+      },
+      {
+        "round": 20,
+        "accuracy": 0.165734008387986,
+        "macro_f1": 0.06750030606975549
+      },
+      {
+        "round": 25,
+        "accuracy": 0.17543278820216657,
+        "macro_f1": 0.066712826321854
+      },
+      {
+        "round": 30,
+        "accuracy": 0.11415272085391041,
+        "macro_f1": 0.0455473007597515
+      }
+    ]
+  },
+  "联邦平均＋差分隐私 ε=4": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.8889128971364456,
+    "accuracy_std": 0.05508064463744221,
+    "macro_f1_mean": 0.630307161578231,
+    "macro_f1_std": 0.05082728050014608,
+    "sample_attack_mean": 0.5363333333333334,
+    "family_attack_mean": 0.5293019183213478,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 0.9475624022020401,
+    "seconds": [
+      32.65623712539673,
+      33.97689199447632,
+      27.584714889526367
+    ],
+    "config": {
+      "name": "联邦平均＋差分隐私 ε=4",
+      "mode": "fed",
+      "families": 1000,
+      "online": 100,
+      "epsilon": 4,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.4165660422087421,
+        "macro_f1": 0.24050204429492217
+      },
+      {
+        "round": 10,
+        "accuracy": 0.6298574756076488,
+        "macro_f1": 0.40351847506760397
+      },
+      {
+        "round": 15,
+        "accuracy": 0.813893040843639,
+        "macro_f1": 0.5578569509308212
+      },
+      {
+        "round": 20,
+        "accuracy": 0.8650250066486095,
+        "macro_f1": 0.6134541747586074
+      },
+      {
+        "round": 25,
+        "accuracy": 0.8891228618364778,
+        "macro_f1": 0.6248378283125242
+      },
+      {
+        "round": 30,
+        "accuracy": 0.8811663049504378,
+        "macro_f1": 0.6166842726340721
+      }
+    ]
+  },
+  "联邦平均＋差分隐私 ε=8": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.9030811103698623,
+    "accuracy_std": 0.05707681136047008,
+    "macro_f1_mean": 0.6454535327864758,
+    "macro_f1_std": 0.04900754954019183,
+    "sample_attack_mean": 0.5223333333333334,
+    "family_attack_mean": 0.5315668685130408,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 0.6647368541317089,
+    "seconds": [
+      39.999149799346924,
+      27.701957941055298,
+      30.08094310760498
+    ],
+    "config": {
+      "name": "联邦平均＋差分隐私 ε=8",
+      "mode": "fed",
+      "families": 1000,
+      "online": 100,
+      "epsilon": 8,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.43036522208046835,
+        "macro_f1": 0.24477856161552247
+      },
+      {
+        "round": 10,
+        "accuracy": 0.7048881377986284,
+        "macro_f1": 0.46682990953737696
+      },
+      {
+        "round": 15,
+        "accuracy": 0.8655326523045583,
+        "macro_f1": 0.6047659674368422
+      },
+      {
+        "round": 20,
+        "accuracy": 0.8655495939884106,
+        "macro_f1": 0.609758294261185
+      },
+      {
+        "round": 25,
+        "accuracy": 0.8986308422474406,
+        "macro_f1": 0.6319765208848253
+      },
+      {
+        "round": 30,
+        "accuracy": 0.9048178362862155,
+        "macro_f1": 0.6341224359343144
+      }
+    ]
+  },
+  "集中式训练（K=400）": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.9766489534540951,
+    "accuracy_std": 0.001417471393100252,
+    "macro_f1_mean": 0.7068253801317134,
+    "macro_f1_std": 0.007861135186095545,
+    "sample_attack_mean": 0.51,
+    "family_attack_mean": null,
+    "uplink_mib_mean": 0.0,
+    "sigma_mean": 0.0,
+    "seconds": [
+      41.19998002052307,
+      38.57601499557495,
+      36.71502614021301
+    ],
+    "config": {
+      "name": "集中式训练（K=400）",
+      "mode": "central",
+      "families": 400,
+      "online": 100,
+      "epsilon": -1,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": []
+  },
+  "参与规模 K=200（无保护）": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.9594776327807115,
+    "accuracy_std": 0.010184436482945428,
+    "macro_f1_mean": 0.6881707395448133,
+    "macro_f1_std": 0.013972472121733488,
+    "sample_attack_mean": 0.5333333333333333,
+    "family_attack_mean": null,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 0.0,
+    "seconds": [
+      24.521231174468994,
+      26.378537893295288,
+      25.40333890914917
+    ],
+    "config": {
+      "name": "参与规模 K=200（无保护）",
+      "mode": "fed",
+      "families": 200,
+      "online": 100,
+      "epsilon": -1,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.4606261491735502,
+        "macro_f1": 0.2912156553587167
+      },
+      {
+        "round": 10,
+        "accuracy": 0.8023289331387611,
+        "macro_f1": 0.5540276760735383
+      },
+      {
+        "round": 15,
+        "accuracy": 0.8994236224703013,
+        "macro_f1": 0.637312796114298
+      },
+      {
+        "round": 20,
+        "accuracy": 0.9329574670202002,
+        "macro_f1": 0.6620994759997111
+      },
+      {
+        "round": 25,
+        "accuracy": 0.9468904480210969,
+        "macro_f1": 0.6710095459737208
+      },
+      {
+        "round": 30,
+        "accuracy": 0.9586925328566126,
+        "macro_f1": 0.6825156297040916
+      }
+    ]
+  },
+  "α=0.05（ε=2）": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.1154450201410047,
+    "accuracy_std": 0.02444949553362348,
+    "macro_f1_mean": 0.024062912329139752,
+    "macro_f1_std": 0.010541384198497372,
+    "sample_attack_mean": 0.5158333333333334,
+    "family_attack_mean": null,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 2.6148500249924655,
+    "seconds": [
+      24.610758781433105,
+      28.64749789237976,
+      26.546597003936768
+    ],
+    "config": {
+      "name": "α=0.05（ε=2）",
+      "mode": "fed",
+      "families": 400,
+      "online": 100,
+      "epsilon": 2,
+      "alpha": 0.05,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.14818646809920413,
+        "macro_f1": 0.025410480322849958
+      },
+      {
+        "round": 10,
+        "accuracy": 0.1525357348614067,
+        "macro_f1": 0.030790648575764707
+      },
+      {
+        "round": 15,
+        "accuracy": 0.10076599610033095,
+        "macro_f1": 0.0265102638544135
+      },
+      {
+        "round": 20,
+        "accuracy": 0.17209963788036683,
+        "macro_f1": 0.037549576819514936
+      },
+      {
+        "round": 25,
+        "accuracy": 0.15282237310189664,
+        "macro_f1": 0.03017354065644431
+      },
+      {
+        "round": 30,
+        "accuracy": 0.12265385551012635,
+        "macro_f1": 0.02588847548509923
+      }
+    ]
+  },
+  "在线率 q=1.0": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.960076139162498,
+    "accuracy_std": 0.005772875661607638,
+    "macro_f1_mean": 0.6917274655039107,
+    "macro_f1_std": 0.014136328438917961,
+    "sample_attack_mean": 0.5191666666666667,
+    "family_attack_mean": null,
+    "uplink_mib_mean": 38.177490234375,
+    "sigma_mean": 0.0,
+    "seconds": [
+      100.71824789047241,
+      95.12408876419067,
+      96.85928797721863
+    ],
+    "config": {
+      "name": "在线率 q=1.0",
+      "mode": "fed",
+      "families": 400,
+      "online": 400,
+      "epsilon": -1,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.4591868001637089,
+        "macro_f1": 0.2932794333927693
+      },
+      {
+        "round": 10,
+        "accuracy": 0.8178329889568531,
+        "macro_f1": 0.5691200381420102
+      },
+      {
+        "round": 15,
+        "accuracy": 0.9026203853170792,
+        "macro_f1": 0.638523984623358
+      },
+      {
+        "round": 20,
+        "accuracy": 0.9260836278222232,
+        "macro_f1": 0.6557693167315883
+      },
+      {
+        "round": 25,
+        "accuracy": 0.9360815923347902,
+        "macro_f1": 0.6623617579115665
+      },
+      {
+        "round": 30,
+        "accuracy": 0.9594269604465991,
+        "macro_f1": 0.6836425101228435
+      }
+    ]
+  },
+  "在线率 q=0.25": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.9463490583962719,
+    "accuracy_std": 0.028543696793693726,
+    "macro_f1_mean": 0.6808079359364715,
+    "macro_f1_std": 0.03239287530919406,
+    "sample_attack_mean": 0.5133333333333333,
+    "family_attack_mean": null,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 0.0,
+    "seconds": [
+      24.805893898010254,
+      24.92143726348877,
+      25.940897941589355
+    ],
+    "config": {
+      "name": "在线率 q=0.25",
+      "mode": "fed",
+      "families": 400,
+      "online": 100,
+      "epsilon": -1,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.4451599046042049,
+        "macro_f1": 0.28308398119139383
+      },
+      {
+        "round": 10,
+        "accuracy": 0.8109318767109223,
+        "macro_f1": 0.5638116724403736
+      },
+      {
+        "round": 15,
+        "accuracy": 0.9032341341225987,
+        "macro_f1": 0.6380929449395687
+      },
+      {
+        "round": 20,
+        "accuracy": 0.9254698025928789,
+        "macro_f1": 0.6559987026222577
+      },
+      {
+        "round": 25,
+        "accuracy": 0.960532818214826,
+        "macro_f1": 0.6845230607874345
+      },
+      {
+        "round": 30,
+        "accuracy": 0.9449088541066683,
+        "macro_f1": 0.6706110409612055
+      }
+    ]
+  },
+  "联邦平均（无保护，K=1000）": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.9482485698531075,
+    "accuracy_std": 0.020765692050399583,
+    "macro_f1_mean": 0.6826737407844057,
+    "macro_f1_std": 0.01534416001165432,
+    "sample_attack_mean": 0.5179999999999999,
+    "family_attack_mean": 0.5446819812909304,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 0.0,
+    "seconds": [
+      48.493637800216675,
+      43.62502670288086,
+      40.26843595504761
+    ],
+    "config": {
+      "name": "联邦平均（无保护，K=1000）",
+      "mode": "fed",
+      "families": 1000,
+      "online": 100,
+      "epsilon": -1,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.4340546896543809,
+        "macro_f1": 0.26863369581445756
+      },
+      {
+        "round": 10,
+        "accuracy": 0.8126808800318508,
+        "macro_f1": 0.5671969448294015
+      },
+      {
+        "round": 15,
+        "accuracy": 0.9213166456819293,
+        "macro_f1": 0.6527006631759183
+      },
+      {
+        "round": 20,
+        "accuracy": 0.9350719405864365,
+        "macro_f1": 0.663454125824337
+      },
+      {
+        "round": 25,
+        "accuracy": 0.9247725852271135,
+        "macro_f1": 0.6519070716025505
+      },
+      {
+        "round": 30,
+        "accuracy": 0.9535643733096896,
+        "macro_f1": 0.6772519889106401
+      }
+    ]
+  },
+  "联邦平均＋差分隐私 ε=0.5": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.28119226029689837,
+    "accuracy_std": 0.12142912039317162,
+    "macro_f1_mean": 0.14131811523354224,
+    "macro_f1_std": 0.0722172765501462,
+    "sample_attack_mean": 0.5416666666666666,
+    "family_attack_mean": 0.5462070235340929,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 3.1858222361928146,
+    "seconds": [
+      32.5548300743103,
+      29.792684078216553,
+      27.413370847702026
+    ],
+    "config": {
+      "name": "联邦平均＋差分隐私 ε=0.5",
+      "mode": "fed",
+      "families": 1000,
+      "online": 100,
+      "epsilon": 0.5,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.21499534535758846,
+        "macro_f1": 0.10426658462358873
+      },
+      {
+        "round": 10,
+        "accuracy": 0.20248025816740414,
+        "macro_f1": 0.08707572825524
+      },
+      {
+        "round": 15,
+        "accuracy": 0.29476378060674996,
+        "macro_f1": 0.1647743850356951
+      },
+      {
+        "round": 20,
+        "accuracy": 0.24655523276378685,
+        "macro_f1": 0.12898960461078685
+      },
+      {
+        "round": 25,
+        "accuracy": 0.2798545705288748,
+        "macro_f1": 0.14777091636296566
+      },
+      {
+        "round": 30,
+        "accuracy": 0.2763163243658536,
+        "macro_f1": 0.13742784759901147
+      }
+    ]
+  },
+  "α=0.05（无保护）": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.7181916479396072,
+    "accuracy_std": 0.179667680099468,
+    "macro_f1_mean": 0.18401238182210702,
+    "macro_f1_std": 0.04667892360577951,
+    "sample_attack_mean": 0.5091666666666667,
+    "family_attack_mean": null,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 0.0,
+    "seconds": [
+      30.8766667842865,
+      31.78299379348755,
+      33.41369390487671
+    ],
+    "config": {
+      "name": "α=0.05（无保护）",
+      "mode": "fed",
+      "families": 400,
+      "online": 100,
+      "epsilon": -1,
+      "alpha": 0.05,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.2341359582210829,
+        "macro_f1": 0.04545212697310022
+      },
+      {
+        "round": 10,
+        "accuracy": 0.416093174231353,
+        "macro_f1": 0.09705368817489309
+      },
+      {
+        "round": 15,
+        "accuracy": 0.5706191919649025,
+        "macro_f1": 0.14326820164049248
+      },
+      {
+        "round": 20,
+        "accuracy": 0.7007009471820553,
+        "macro_f1": 0.17911332370444197
+      },
+      {
+        "round": 25,
+        "accuracy": 0.7685316609007442,
+        "macro_f1": 0.19792567771470057
+      },
+      {
+        "round": 30,
+        "accuracy": 0.7343075006962027,
+        "macro_f1": 0.18921628637163931
+      }
+    ]
+  },
+  "在线率 q=0.5": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.9672849601394095,
+    "accuracy_std": 0.0026313259064702573,
+    "macro_f1_mean": 0.6975424466318708,
+    "macro_f1_std": 0.012044370083065012,
+    "sample_attack_mean": 0.5141666666666667,
+    "family_attack_mean": null,
+    "uplink_mib_mean": 19.0887451171875,
+    "sigma_mean": 0.0,
+    "seconds": [
+      47.53598117828369,
+      47.66788721084595,
+      47.0101478099823
+    ],
+    "config": {
+      "name": "在线率 q=0.5",
+      "mode": "fed",
+      "families": 400,
+      "online": 200,
+      "epsilon": -1,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.45586137736610083,
+        "macro_f1": 0.29413515552041053
+      },
+      {
+        "round": 10,
+        "accuracy": 0.8171044771788657,
+        "macro_f1": 0.5689021434592347
+      },
+      {
+        "round": 15,
+        "accuracy": 0.9243813505860287,
+        "macro_f1": 0.6553027708700195
+      },
+      {
+        "round": 20,
+        "accuracy": 0.9292239934876245,
+        "macro_f1": 0.6593949371306955
+      },
+      {
+        "round": 25,
+        "accuracy": 0.9250983533543718,
+        "macro_f1": 0.6523270366049524
+      },
+      {
+        "round": 30,
+        "accuracy": 0.9660575285559272,
+        "macro_f1": 0.6890953450032726
+      }
+    ]
+  },
+  "α=0.5（ε=2）": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.32435555596150195,
+    "accuracy_std": 0.06681810502508692,
+    "macro_f1_mean": 0.18300622962578392,
+    "macro_f1_std": 0.056106746800751,
+    "sample_attack_mean": 0.5166666666666667,
+    "family_attack_mean": null,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 2.6148500249924655,
+    "seconds": [
+      27.243546962738037,
+      25.96127986907959,
+      26.36693000793457
+    ],
+    "config": {
+      "name": "α=0.5（ε=2）",
+      "mode": "fed",
+      "families": 400,
+      "online": 100,
+      "epsilon": 2,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.17299194613606309,
+        "macro_f1": 0.09227224944803154
+      },
+      {
+        "round": 10,
+        "accuracy": 0.26516897399880107,
+        "macro_f1": 0.12457290498244007
+      },
+      {
+        "round": 15,
+        "accuracy": 0.263943797677769,
+        "macro_f1": 0.15548757416240397
+      },
+      {
+        "round": 20,
+        "accuracy": 0.3302990275824644,
+        "macro_f1": 0.17151111110285056
+      },
+      {
+        "round": 25,
+        "accuracy": 0.35261545628648155,
+        "macro_f1": 0.18093271478417483
+      },
+      {
+        "round": 30,
+        "accuracy": 0.31988658251912555,
+        "macro_f1": 0.1777568170957827
+      }
+    ]
+  },
+  "α=20（ε=2）": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.48882835778745903,
+    "accuracy_std": 0.05567797525687944,
+    "macro_f1_mean": 0.4045845086964109,
+    "macro_f1_std": 0.06513321480997655,
+    "sample_attack_mean": 0.6058333333333333,
+    "family_attack_mean": null,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 2.6148500249924655,
+    "seconds": [
+      27.35498809814453,
+      26.303352117538452,
+      27.465068101882935
+    ],
+    "config": {
+      "name": "α=20（ε=2）",
+      "mode": "fed",
+      "families": 400,
+      "online": 100,
+      "epsilon": 2,
+      "alpha": 20,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.29803636296602126,
+        "macro_f1": 0.20360804161739418
+      },
+      {
+        "round": 10,
+        "accuracy": 0.33067672383012797,
+        "macro_f1": 0.23830766590355115
+      },
+      {
+        "round": 15,
+        "accuracy": 0.4328078313460984,
+        "macro_f1": 0.35610772571738103
+      },
+      {
+        "round": 20,
+        "accuracy": 0.3910243059945673,
+        "macro_f1": 0.3209746768628154
+      },
+      {
+        "round": 25,
+        "accuracy": 0.5353760041943408,
+        "macro_f1": 0.46575537804539363
+      },
+      {
+        "round": 30,
+        "accuracy": 0.49198446884510677,
+        "macro_f1": 0.40552453094824464
+      }
+    ]
+  },
+  "α=20（无保护）": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.9658313077760389,
+    "accuracy_std": 0.006014250299939526,
+    "macro_f1_mean": 0.9163651544419348,
+    "macro_f1_std": 0.005881588651976197,
+    "sample_attack_mean": 0.5483333333333333,
+    "family_attack_mean": null,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 0.0,
+    "seconds": [
+      34.40149474143982,
+      33.52968215942383,
+      34.77630019187927
+    ],
+    "config": {
+      "name": "α=20（无保护）",
+      "mode": "fed",
+      "families": 400,
+      "online": 100,
+      "epsilon": -1,
+      "alpha": 20,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.7083556251446153,
+        "macro_f1": 0.6464864127555937
+      },
+      {
+        "round": 10,
+        "accuracy": 0.8660937275960969,
+        "macro_f1": 0.8102623994455264
+      },
+      {
+        "round": 15,
+        "accuracy": 0.8760277866936336,
+        "macro_f1": 0.8219212751708141
+      },
+      {
+        "round": 20,
+        "accuracy": 0.9618984850398918,
+        "macro_f1": 0.9127878436722091
+      },
+      {
+        "round": 25,
+        "accuracy": 0.9667757988960713,
+        "macro_f1": 0.9172347561279451
+      },
+      {
+        "round": 30,
+        "accuracy": 0.964385869313495,
+        "macro_f1": 0.9150703866681423
+      }
+    ]
+  },
+  "联邦平均＋差分隐私 ε=1": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.5737282702281977,
+    "accuracy_std": 0.037556717444273434,
+    "macro_f1_mean": 0.3654281917831277,
+    "macro_f1_std": 0.02914651560931155,
+    "sample_attack_mean": 0.5413333333333333,
+    "family_attack_mean": 0.5455814572252989,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 1.9478526553524222,
+    "seconds": [
+      30.98236632347107,
+      27.796733140945435,
+      34.574191093444824
+    ],
+    "config": {
+      "name": "联邦平均＋差分隐私 ε=1",
+      "mode": "fed",
+      "families": 1000,
+      "online": 100,
+      "epsilon": 1,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.31967340471319483,
+        "macro_f1": 0.17595083755077776
+      },
+      {
+        "round": 10,
+        "accuracy": 0.37293469567983034,
+        "macro_f1": 0.2074258261375671
+      },
+      {
+        "round": 15,
+        "accuracy": 0.5097445104849453,
+        "macro_f1": 0.32226114822336255
+      },
+      {
+        "round": 20,
+        "accuracy": 0.5529267802115642,
+        "macro_f1": 0.3548394688264642
+      },
+      {
+        "round": 25,
+        "accuracy": 0.6359951493424827,
+        "macro_f1": 0.4212810025372084
+      },
+      {
+        "round": 30,
+        "accuracy": 0.5630500731493661,
+        "macro_f1": 0.348020624727343
+      }
+    ]
+  },
+  "在线率 q=0.5＋相关性掉线": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.9414764371625238,
+    "accuracy_std": 0.04337450044221782,
+    "macro_f1_mean": 0.6760260599148861,
+    "macro_f1_std": 0.046418623445941,
+    "sample_attack_mean": 0.5099999999999999,
+    "family_attack_mean": null,
+    "uplink_mib_mean": 17.17987060546875,
+    "sigma_mean": 0.0,
+    "seconds": [
+      45.567195892333984,
+      45.992844104766846,
+      40.33372712135315
+    ],
+    "config": {
+      "name": "在线率 q=0.5＋相关性掉线",
+      "mode": "fed",
+      "families": 400,
+      "online": 200,
+      "epsilon": -1,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": true,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.4654334483390646,
+        "macro_f1": 0.29522638645721355
+      },
+      {
+        "round": 10,
+        "accuracy": 0.8103246833309691,
+        "macro_f1": 0.5623026129714
+      },
+      {
+        "round": 15,
+        "accuracy": 0.9043008396237885,
+        "macro_f1": 0.6412424708939666
+      },
+      {
+        "round": 20,
+        "accuracy": 0.9310577556359929,
+        "macro_f1": 0.6578440609067173
+      },
+      {
+        "round": 25,
+        "accuracy": 0.9375344859608017,
+        "macro_f1": 0.6661383721546208
+      },
+      {
+        "round": 30,
+        "accuracy": 0.939001963307382,
+        "macro_f1": 0.6650303095426111
+      }
+    ]
+  },
+  "α=0.5（无保护）": {
+    "seeds": [
+      22,
+      23,
+      24
+    ],
+    "accuracy_mean": 0.9462975728287817,
+    "accuracy_std": 0.0284464080777003,
+    "macro_f1_mean": 0.6807408193006683,
+    "macro_f1_std": 0.03223018074908849,
+    "sample_attack_mean": 0.5125000000000001,
+    "family_attack_mean": null,
+    "uplink_mib_mean": 9.54437255859375,
+    "sigma_mean": 0.0,
+    "seconds": [
+      27.228711128234863,
+      26.26698112487793,
+      26.475560188293457
+    ],
+    "config": {
+      "name": "α=0.5（无保护）",
+      "mode": "fed",
+      "families": 400,
+      "online": 100,
+      "epsilon": -1,
+      "alpha": 0.5,
+      "rounds": 30,
+      "correlated_dropout": false,
+      "include_no_dp": false
+    },
+    "history": [
+      {
+        "round": 5,
+        "accuracy": 0.4451599046042049,
+        "macro_f1": 0.28308398119139383
+      },
+      {
+        "round": 10,
+        "accuracy": 0.8109318767109223,
+        "macro_f1": 0.5638116724403736
+      },
+      {
+        "round": 15,
+        "accuracy": 0.9033008007892653,
+        "macro_f1": 0.6381167544633782
+      },
+      {
+        "round": 20,
+        "accuracy": 0.924977965858185,
+        "macro_f1": 0.6557494878496618
+      },
+      {
+        "round": 25,
+        "accuracy": 0.9608067911373285,
+        "macro_f1": 0.6848742562125075
+      },
+      {
+        "round": 30,
+        "accuracy": 0.9449811366367017,
+        "macro_f1": 0.6707634528504989
+      }
+    ]
+  }
+}

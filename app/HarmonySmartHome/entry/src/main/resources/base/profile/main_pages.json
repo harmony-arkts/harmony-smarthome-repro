@@ -1,0 +1,24 @@
+{
+  "src": [
+    "page/home/Index",
+    "page/system/LoginPage",
+    "page/device/DeviceDetailPage",
+    "page/monitor/LinkMonitorPage",
+    "page/device/AddDevicePage",
+    "page/device/ScanDevicePage",
+    "page/device/BindDevicePage",
+    "page/family/FamilyManagePage",
+    "page/family/RoomManagePage",
+    "page/device/AssignDevicePage",
+    "page/device/DeviceSharePage",
+    "page/scene/SceneDetailPage",
+    "page/scene/SceneCreatePage",
+    "page/scene/LinkagePage",
+    "page/system/NotificationPage",
+    "page/system/LogPage",
+    "page/system/SettingsPage",
+    "page/system/FeedbackPage",
+    "page/system/AboutPage",
+    "page/experiment/ExperimentDetailPage"
+  ]
+}

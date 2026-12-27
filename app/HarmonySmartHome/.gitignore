@@ -1,0 +1,12 @@
+.hvigor/
+.idea/
+.codebuddy/
+node_modules/
+oh_modules/
+build/
+**/.DS_Store
+*.hap
+*.app
+*.p12
+*.cer
+*.p7b

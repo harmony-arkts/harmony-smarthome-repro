@@ -1,0 +1,24 @@
+# 原始数据与可再生成缓存（不作为仓库内容上传）
+data/_mirror/
+data/source/
+data/processed/
+**/__pycache__/
+*.pyc
+.DS_Store
+
+# 设备与系统生成物
+.hvigor/
+.idea/
+.codebuddy/
+node_modules/
+oh_modules/
+build/
+*.hap
+*.app
+*.p12
+*.cer
+*.p7b
+
+# 本地配置与密钥
+**/local.properties
+**/secrets.*

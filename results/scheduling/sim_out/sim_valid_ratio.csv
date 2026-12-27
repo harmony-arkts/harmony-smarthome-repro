@@ -1,0 +1,16 @@
+﻿scenario,strategy,0
+interf,fixed,
+interf,greedy,27.3
+interf,proposed,85.6
+interf,roundrobin,100.0
+interf,threshold,83.3
+move,fixed,
+move,greedy,45.7
+move,proposed,93.0
+move,roundrobin,100.0
+move,threshold,92.0
+stable,fixed,
+stable,greedy,21.1
+stable,proposed,74.8
+stable,roundrobin,100.0
+stable,threshold,73.7

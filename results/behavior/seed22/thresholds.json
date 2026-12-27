@@ -1,0 +1,30 @@
+[
+  {
+    "threshold": 0.3,
+    "coverage": 0.8975200583515682,
+    "pre_accuracy": 0.7769199512393336,
+    "error_rate": 0.2230800487606664,
+    "correct_pre_execution_ratio": 0.6973012399708242
+  },
+  {
+    "threshold": 0.5,
+    "coverage": 0.6331145149525893,
+    "pre_accuracy": 0.907258064516129,
+    "error_rate": 0.09274193548387097,
+    "correct_pre_execution_ratio": 0.574398249452954
+  },
+  {
+    "threshold": 0.7,
+    "coverage": 0.5488694383661561,
+    "pre_accuracy": 0.9435215946843853,
+    "error_rate": 0.05647840531561462,
+    "correct_pre_execution_ratio": 0.5178701677607586
+  },
+  {
+    "threshold": 0.9,
+    "coverage": 0.47410649161196206,
+    "pre_accuracy": 0.9638461538461538,
+    "error_rate": 0.036153846153846154,
+    "correct_pre_execution_ratio": 0.45696571845368344
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "rule": {
+    "accuracy_mean": 0.6889407645170703,
+    "accuracy_std": 0.0,
+    "precision_macro_mean": 0.3111871185454892,
+    "precision_macro_std": 0.0,
+    "recall_macro_mean": 0.2961805702333269,
+    "recall_macro_std": 0.0,
+    "f1_macro_mean": 0.28455272391449526,
+    "f1_macro_std": 0.0,
+    "seconds": [
+      0.04749584197998047,
+      0.021384000778198242,
+      0.023045063018798828
+    ],
+    "parameter_count": null
+  },
+  "context": {
+    "accuracy_mean": 0.6941931718704405,
+    "accuracy_std": 1.3597399555105182e-16,
+    "precision_macro_mean": 0.31687908793124736,
+    "precision_macro_std": 0.0,
+    "recall_macro_mean": 0.291226265898975,
+    "recall_macro_std": 0.0,
+    "f1_macro_mean": 0.28849323581648345,
+    "f1_macro_std": 0.0,
+    "seconds": [
+      0.030775785446166992,
+      0.022829055786132812,
+      0.023976802825927734
+    ],
+    "parameter_count": null
+  },
+  "mean_dqn": {
+    "accuracy_mean": 0.7053788541970626,
+    "accuracy_std": 0.005735443240076068,
+    "precision_macro_mean": 0.31246863156536514,
+    "precision_macro_std": 0.029714103373953145,
+    "recall_macro_mean": 0.27758334957330916,
+    "recall_macro_std": 0.004488420687154481,
+    "f1_macro_mean": 0.26838186937113395,
+    "f1_macro_std": 0.00811113721348229,
+    "seconds": [
+      1.0963551998138428,
+      1.1324968338012695,
+      1.106553077697754
+    ],
+    "parameter_count": 2842
+  },
+  "lstm": {
+    "accuracy_mean": 0.721427876665694,
+    "accuracy_std": 0.0090708790444776,
+    "precision_macro_mean": 0.33128216458063026,
+    "precision_macro_std": 0.032050837309136625,
+    "recall_macro_mean": 0.29742451505500994,
+    "recall_macro_std": 0.013388032176666773,
+    "f1_macro_mean": 0.2981229440609143,
+    "f1_macro_std": 0.01949960252400766,
+    "seconds": [
+      2.2872509956359863,
+      3.4618420600891113,
+      3.3424971103668213
+    ],
+    "parameter_count": 21722
+  },
+  "lstm_dqn": {
+    "accuracy_mean": 0.7204552086372922,
+    "accuracy_std": 0.007165467848152156,
+    "precision_macro_mean": 0.35147730372798086,
+    "precision_macro_std": 0.004715343101581243,
+    "recall_macro_mean": 0.30706700109662516,
+    "recall_macro_std": 0.0068444146037040295,
+    "f1_macro_mean": 0.3122045616962886,
+    "f1_macro_std": 0.007365477699389704,
+    "seconds": [
+      3.17854905128479,
+      4.588913202285767,
+      4.233377933502197
+    ],
+    "parameter_count": 21722
+  }
+}

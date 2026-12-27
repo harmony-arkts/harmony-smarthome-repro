@@ -1,0 +1,35 @@
+本目录由 simulate.py 生成，是离散事件仿真的结果，不是原型系统实测数据。
+参数:
+  step_s = 0.1
+  duration_s = 180
+  probe_s = 0.2
+  base_ms = {'5g': 4.5, '2.4g': 6.5, 'bt': 20.0}
+  base_sigma = 0.3
+  spike_prob = 0.01
+  spike_mult = 4.0
+  base_loss = 0.002
+  walk_sd = 0.15
+  walk_phi = 0.95
+  interf_mult = 12.0
+  interf_sigma = 0.6
+  interf_loss = 0.04
+  interf_on_s = 30.0
+  interf_off_s = 30.0
+  interf_jitter_s = 2.0
+  move_period_s = 60.0
+  move_mult = {'5g': 10.0, '2.4g': 2.5, 'bt': 1.0}
+  move_loss = {'5g': 0.03, '2.4g': 0.005, 'bt': 0.0}
+  bw_max = {'5g': 600.0, '2.4g': 200.0, 'bt': 1.0}
+  p_norm = {'5g': 1.0, '2.4g': 0.9, 'bt': 0.3}
+  t_th_ms = 10.0
+  r_th = 0.1
+  probe_rtt_sigma = 0.2
+  probe_bw_sigma = 0.15
+  win = 8
+  alpha = 0.5
+  theta = 0.05
+  cooldown_s = 5.0
+  switch_ms = 150.0
+  loss_win = 25
+  roundrobin_s = 30.0
+  use_bt = True
